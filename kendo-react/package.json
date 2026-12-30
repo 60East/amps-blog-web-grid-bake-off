@@ -47,7 +47,8 @@
   },
   "overrides": {
     "renderkid": {
-      "css-select": "^7.0.0"
+      "css-select": "^7.0.0",
+      "htmlparser2": "^12.0.0"
     }
   }
 }
